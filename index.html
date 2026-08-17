@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noli Me Tangere | Digital Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <div class="logo">NOLI ME TANGERE</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#history">History</a></li>
+            <li><a href="#characters">Characters</a></li>
+            <li><a href="#issues">Issues</a></li>
+            <li><a href="#references">References</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Noli Me Tangere</h1>
+
+            <p>
+                A Digital Exploration of Jose Rizal's
+                Novel, Characters, and Social Issues
+            </p>
+
+            <a href="#characters" class="button">
+                Explore Characters
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- HISTORICAL BACKGROUND -->
+    <section id="history" class="section">
+
+        <h2>Historical Background</h2>
+
+        <div class="content-box">
+
+            <p>
+                <strong>Noli Me Tangere</strong> is a novel written by
+                Filipino national hero Jose Rizal. It was published in
+                Berlin, Germany in 1887.
+            </p>
+
+            <p>
+                The novel portrays the social, political, and religious
+                conditions of the Philippines during Spanish colonial rule.
+                Rizal used the story to expose abuses, discrimination,
+                corruption, and inequality experienced by Filipinos.
+            </p>
+
+            <p>
+                Through fictional characters and events, Rizal presented
+                problems that existed in Philippine society and encouraged
+                readers to recognize the need for social reform.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHARACTERS -->
+    <section id="characters" class="section">
+
+        <h2>Major Characters</h2>
+
+        <p class="section-description">
+            Explore the major characters and what they represent
+            in Philippine society.
+        </p>
+
+        <div class="character-container">
+
+            <!-- CRISOSTOMO IBARRA -->
+            <div class="character-card">
+
+                <div class="character-image">
+                    C
+                </div>
+
+                <h3>Crisostomo Ibarra</h3>
+
+                <p>
+                    A young Filipino who returns to the Philippines
+                    after studying in Europe.
+                </p>
+
+                <button onclick="showCharacter('ibarra')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- MARIA CLARA -->
+            <div class="character-card">
+
+                <div class="character-image">
+                    M
+                </div>
+
+                <h3>Maria Clara</h3>
+
+                <p>
+                    Ibarra's beloved who represents the expectations
+                    placed upon women during the colonial period.
+                </p>
+
+                <button onclick="showCharacter('maria')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- ELIAS -->
+            <div class="character-card">
+
+                <div class="character-image">
+                    E
+                </div>
+
+                <h3>Elias</h3>
+
+                <p>
+                    A character who represents Filipinos who suffer
+                    from injustice and oppression.
+                </p>
+
+                <button onclick="showCharacter('elias')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- PADRE DAMASO -->
+            <div class="character-card">
+
+                <div class="character-image">
+                    P
+                </div>
+
+                <h3>Padre Damaso</h3>
+
+                <p>
+                    A Spanish friar who represents religious authority
+                    and clerical abuse.
+                </p>
+
+                <button onclick="showCharacter('damaso')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- SISA -->
+            <div class="character-card">
+
+                <div class="character-image">
+                    S
+                </div>
+
+                <h3>Sisa</h3>
+
+                <p>
+                    A mother whose suffering illustrates the effects
+                    of poverty and social injustice.
+                </p>
+
+                <button onclick="showCharacter('sisa')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- KAPITAN TIAGO -->
+            <div class="character-card">
+
+                <div class="character-image">
+                    K
+                </div>
+
+                <h3>Kapitan Tiago</h3>
+
+                <p>
+                    A wealthy Filipino who represents the influence
+                    of social status and colonial society.
+                </p>
+
+                <button onclick="showCharacter('tiago')">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHARACTER INFORMATION POPUP -->
+    <div id="characterModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeCharacter()">
+                &times;
+            </span>
+
+            <h2 id="characterName"></h2>
+
+            <h3>Symbolic Role</h3>
+
+            <p id="characterRole"></p>
+
+            <h3>Modern Filipino Parallel</h3>
+
+            <p id="characterModern"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- SOCIO-POLITICAL ISSUES -->
+    <section id="issues" class="section">
+
+        <h2>Socio-Political Issues</h2>
+
+        <div class="issues-container">
+
+            <div class="issue">
+                <h3>Clerical Abuse</h3>
+
+                <p>
+                    The novel portrays the misuse of religious authority
+                    and the abuse of power by some members of the clergy.
+                </p>
+            </div>
+
+
+            <div class="issue">
+                <h3>Education</h3>
+
+                <p>
+                    Rizal emphasized the importance of education and
+                    presented the difficulties faced by Filipinos who
+                    wanted educational reform.
+                </p>
+            </div>
+
+
+            <div class="issue">
+                <h3>Social Inequality</h3>
+
+                <p>
+                    The novel shows the unequal treatment of people based
+                    on social class, race, and political influence.
+                </p>
+            </div>
+
+
+            <div class="issue">
+                <h3>Colonial Oppression</h3>
+
+                <p>
+                    Noli Me Tangere exposes the effects of Spanish
+                    colonial rule on Filipino society.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REFERENCES -->
+    <section id="references" class="section">
+
+        <h2>References</h2>
+
+        <div class="content-box">
+
+            <p>
+                Rizal, J. (1887). <i>Noli Me Tangere</i>.
+            </p>
+
+            <p>
+                Add your other sources here using APA 7th Edition format.
+            </p>
+
+            <p>
+                Your website should contain at least five reliable sources.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Noli & Fili Digital Project</h3>
+
+        <p>
+            Exploring Rizal's literature through technology.
+        </p>
+
+        <p>
+            © 2026 Student Digital Project
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
